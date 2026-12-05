@@ -1,4 +1,4 @@
-'''
+
 student =  {"name": "Anuj", "Branch": "AIDS", "RTU Roll": "23EARAD020", "Email":"xyz@gmail.com"}
 #check the type of object 
 print(type(student))
@@ -33,7 +33,7 @@ print(student.keys())
 
 #clear the dictionary
 print(student.clear())
-'''
+
 
 line = "A futures contract is a derivative but the futures exchange doesn't call them derivatives they call them futures."
 s = line.split()
