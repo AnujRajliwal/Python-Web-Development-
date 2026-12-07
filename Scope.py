@@ -51,4 +51,49 @@ outer()
 4. x = 20 modifies that existing variable.
 5. Both print statements now display 20.'''
 
-#
+#Common Error and How to Fix Them
+#Unbound Local Error
+n= 1 
+def t():
+    global n
+    n += 1
+t()
+
+#Name Error
+def t():
+    y= 5
+    return y
+result =t()
+print(result)
+#This is generally a better approach when you want to use a function's result outside it.
+
+
+#Practice Time 
+#Question 1= Eassy
+a = 5
+def f():
+    a = 10 
+    print(a)
+f()
+print(a)
+
+#Question 2= Medium
+total = 0
+def add(n):
+    global total
+    total =  total + n
+add(10)
+print(total)
+
+#Question 3= Hard
+def outer():
+    n = 1 
+    def inner():
+        nonlocal n
+        n =  n + 3 
+    inner()
+    inner()
+    return n 
+print(outer())
+#It change the value 2 times because we called the inner function 2 times.
+
